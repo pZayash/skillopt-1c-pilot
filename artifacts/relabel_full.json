@@ -1,0 +1,1628 @@
+{
+  "summary": {
+    "n": 110,
+    "ok": 110,
+    "fail": 0,
+    "failure_mode_changed_pct": 12.7,
+    "cost_usd_est": 0.8487,
+    "wall_s": 735.6,
+    "dry_run": false,
+    "errors": [],
+    "samples": [
+      {
+        "id": "query-rule-0012",
+        "old_input_len": 220,
+        "new_input_len": 291,
+        "failure_mode_changed": false,
+        "blacklist_hits": [],
+        "usage": {
+          "input_tokens": 470,
+          "output_tokens": 108,
+          "estimated": true
+        },
+        "old_input_preview": "Запрос к остаткам регистра «ВзаиморасчетыСКонтрагентамиМП» (виртуальная таблица .Остатки), с отбором по условию из конте",
+        "new_input_preview": "Получить по регистру «ВзаиморасчетыСКонтрагентамиМП» текущую задолженность контрагентов: для каждого контрагента вернуть"
+      },
+      {
+        "id": "query-rule-0011",
+        "old_input_len": 464,
+        "new_input_len": 452,
+        "failure_mode_changed": false,
+        "blacklist_hits": [],
+        "usage": {
+          "input_tokens": 1036,
+          "output_tokens": 147,
+          "estimated": true
+        },
+        "old_input_preview": "Подготовить данные об изменениях движений регистра «БонусныеБаллы» перед записью: сопоставить ранее рассчитанные движени",
+        "new_input_preview": "Подготовить данные об изменениях движений регистра «БонусныеБаллы» перед записью: сравнить ранее рассчитанные движения д"
+      },
+      {
+        "id": "query-rule-0014",
+        "old_input_len": 207,
+        "new_input_len": 258,
+        "failure_mode_changed": false,
+        "blacklist_hits": [],
+        "usage": {
+          "input_tokens": 637,
+          "output_tokens": 99,
+          "estimated": true
+        },
+        "old_input_preview": "Собрать ВТ перед записью движений регистра «ДвиженияСерииНоменклатуры»: строки из ВТ изменений плюс актуальные движения ",
+        "new_input_preview": "Сформировать набор данных перед записью движений регистра «ДвиженияСерииНоменклатуры»: включить строки изменений и текущ"
+      },
+      {
+        "id": "query-rule-0013",
+        "old_input_len": 200,
+        "new_input_len": 390,
+        "failure_mode_changed": false,
+        "blacklist_hits": [],
+        "usage": {
+          "input_tokens": 1133,
+          "output_tokens": 132,
+          "estimated": true
+        },
+        "old_input_preview": "Собрать ВТ перед записью движений регистра «ВнеоборотныеАктивы»: строки из ВТ изменений плюс актуальные движения по реги",
+        "new_input_preview": "Сформировать набор изменений перед записью движений регистра «ВнеоборотныеАктивы» по регистратору &Регистратор: учесть р"
+      },
+      {
+        "id": "query-rule-0015",
+        "old_input_len": 207,
+        "new_input_len": 507,
+        "failure_mode_changed": false,
+        "blacklist_hits": [],
+        "usage": {
+          "input_tokens": 1016,
+          "output_tokens": 161,
+          "estimated": true
+        },
+        "old_input_preview": "Собрать ВТ перед записью движений регистра «ДвиженияСерииНоменклатуры»: строки из ВТ изменений плюс актуальные движения ",
+        "new_input_preview": "Перед записью движений регистра «ДвиженияСерииНоменклатуры» подготовить общий набор изменений по сериям номенклатуры: уч"
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "query-rule-0012",
+      "old_input_len": 220,
+      "new_input_len": 291,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 470,
+        "output_tokens": 108,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ВзаиморасчетыСКонтрагентамиМП» (виртуальная таблица .Остатки), с отбором по условию из конте",
+      "new_input_preview": "Получить по регистру «ВзаиморасчетыСКонтрагентамиМП» текущую задолженность контрагентов: для каждого контрагента вернуть"
+    },
+    {
+      "id": "query-rule-0011",
+      "old_input_len": 464,
+      "new_input_len": 452,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1036,
+        "output_tokens": 147,
+        "estimated": true
+      },
+      "old_input_preview": "Подготовить данные об изменениях движений регистра «БонусныеБаллы» перед записью: сопоставить ранее рассчитанные движени",
+      "new_input_preview": "Подготовить данные об изменениях движений регистра «БонусныеБаллы» перед записью: сравнить ранее рассчитанные движения д"
+    },
+    {
+      "id": "query-rule-0014",
+      "old_input_len": 207,
+      "new_input_len": 258,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 637,
+        "output_tokens": 99,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДвиженияСерииНоменклатуры»: строки из ВТ изменений плюс актуальные движения ",
+      "new_input_preview": "Сформировать набор данных перед записью движений регистра «ДвиженияСерииНоменклатуры»: включить строки изменений и текущ"
+    },
+    {
+      "id": "query-rule-0013",
+      "old_input_len": 200,
+      "new_input_len": 390,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1133,
+        "output_tokens": 132,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ВнеоборотныеАктивы»: строки из ВТ изменений плюс актуальные движения по реги",
+      "new_input_preview": "Сформировать набор изменений перед записью движений регистра «ВнеоборотныеАктивы» по регистратору &Регистратор: учесть р"
+    },
+    {
+      "id": "query-rule-0015",
+      "old_input_len": 207,
+      "new_input_len": 507,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1016,
+        "output_tokens": 161,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДвиженияСерииНоменклатуры»: строки из ВТ изменений плюс актуальные движения ",
+      "new_input_preview": "Перед записью движений регистра «ДвиженияСерииНоменклатуры» подготовить общий набор изменений по сериям номенклатуры: уч"
+    },
+    {
+      "id": "query-rule-0016",
+      "old_input_len": 213,
+      "new_input_len": 281,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 581,
+        "output_tokens": 101,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДенежныеСредстваИзменение» со структурой движений регистра «ДенежныеСредства» (без строк данн",
+      "new_input_preview": "Подготовить набор полей для расчета изменений движений регистра «ДенежныеСредства» перед записью: сохранить измерения дв"
+    },
+    {
+      "id": "query-rule-0017",
+      "old_input_len": 171,
+      "new_input_len": 320,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 675,
+        "output_tokens": 113,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДенежныеСредстваПередЗаписью» по движениям регистра «ДенежныеСредства» (парам",
+      "new_input_preview": "Собрать движения регистра «ДенежныеСредства» по регистратору &Регистратор перед записью с учетом &Замещение: для каждой "
+    },
+    {
+      "id": "query-rule-0018",
+      "old_input_len": 198,
+      "new_input_len": 504,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 160,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредства»: строки из ВТ изменений плюс актуальные движения по регист",
+      "new_input_preview": "Подготовить данные перед записью движений регистра «ДенежныеСредства»: учесть строки из набора изменений «ДвиженияДенежн"
+    },
+    {
+      "id": "query-rule-0019",
+      "old_input_len": 198,
+      "new_input_len": 452,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1290,
+        "output_tokens": 147,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредства»: строки из ВТ изменений плюс актуальные движения по регист",
+      "new_input_preview": "Перед записью движений регистра «ДенежныеСредства» определить изменения денежных средств по регистратору &Регистратор: с"
+    },
+    {
+      "id": "query-rule-0020",
+      "old_input_len": 243,
+      "new_input_len": 379,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 592,
+        "output_tokens": 126,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДенежныеСредстваВКассахККМИзменение» со структурой движений регистра «ДенежныеСредстваВКассах",
+      "new_input_preview": "Подготовить набор данных для расчета изменений движений регистра «ДенежныеСредстваВКассахККМ» перед записью: сохранить с"
+    },
+    {
+      "id": "query-rule-0021",
+      "old_input_len": 191,
+      "new_input_len": 333,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 678,
+        "output_tokens": 116,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДенежныеСредстваВКассахККМПередЗаписью» по движениям регистра «ДенежныеСредст",
+      "new_input_preview": "Собрать движения регистра «ДенежныеСредстваВКассахККМ» перед записью для регистратора &Регистратор с учетом условия &Зам"
+    },
+    {
+      "id": "query-rule-0022",
+      "old_input_len": 208,
+      "new_input_len": 432,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 814,
+        "output_tokens": 142,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредстваВКассахККМ»: строки из ВТ изменений плюс актуальные движения",
+      "new_input_preview": "Подготовить набор данных перед записью движений регистра «ДенежныеСредстваВКассахККМ»: включить строки изменений и дейст"
+    },
+    {
+      "id": "query-rule-0024",
+      "old_input_len": 237,
+      "new_input_len": 333,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 568,
+        "output_tokens": 114,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДенежныеСредстваВРезервеИзменение» со структурой движений регистра «ДенежныеСредстваВРезерве»",
+      "new_input_preview": "Для обработки записи регистра «ДенежныеСредстваВРезерве» подготовить описание данных изменения движений: НомерСтроки, Ор"
+    },
+    {
+      "id": "query-rule-0023",
+      "old_input_len": 208,
+      "new_input_len": 548,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1251,
+        "output_tokens": 171,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредстваВКассахККМ»: строки из ВТ изменений плюс актуальные движения",
+      "new_input_preview": "Для подготовки записи движений регистра «ДенежныеСредстваВКассахККМ» рассчитать изменения по регистратору &Регистратор: "
+    },
+    {
+      "id": "query-rule-0025",
+      "old_input_len": 187,
+      "new_input_len": 343,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 639,
+        "output_tokens": 118,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДенежныеСредстваВРезервеПередЗаписью» по движениям регистра «ДенежныеСредства",
+      "new_input_preview": "Перед записью подготовить данные по движениям регистра «ДенежныеСредстваВРезерве» для регистратора &Регистратор с учетом"
+    },
+    {
+      "id": "query-rule-0026",
+      "old_input_len": 206,
+      "new_input_len": 425,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 785,
+        "output_tokens": 141,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредстваВРезерве»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Сформировать набор данных для контроля перед записью движений регистра «ДенежныеСредстваВРезерве»: включить строки подго"
+    },
+    {
+      "id": "query-rule-0028",
+      "old_input_len": 249,
+      "new_input_len": 379,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 617,
+        "output_tokens": 126,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДенежныеСредстваКПоступлениюИзменение» со структурой движений регистра «ДенежныеСредстваКПост",
+      "new_input_preview": "Подготовить заготовку набора данных для расчета изменений движений регистра «ДенежныеСредстваКПоступлению» перед записью"
+    },
+    {
+      "id": "query-rule-0029",
+      "old_input_len": 195,
+      "new_input_len": 372,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 707,
+        "output_tokens": 126,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДенежныеСредстваКПоступлениюПередЗаписью» по движениям регистра «ДенежныеСред",
+      "new_input_preview": "Собрать движения регистра накопления «ДенежныеСредстваКПоступлению» по регистратору &Регистратор перед записью с учетом "
+    },
+    {
+      "id": "query-rule-0027",
+      "old_input_len": 206,
+      "new_input_len": 403,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1212,
+        "output_tokens": 135,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредстваВРезерве»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Сформировать набор изменений перед записью движений регистра «ДенежныеСредстваВРезерве»: учесть ранее подготовленные стр"
+    },
+    {
+      "id": "query-rule-0030",
+      "old_input_len": 356,
+      "new_input_len": 412,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 899,
+        "output_tokens": 137,
+        "estimated": true
+      },
+      "old_input_preview": "Подготовить данные перед записью движений регистра «ДенежныеСредстваКПоступлению»: учесть строки из набора изменений и т",
+      "new_input_preview": "Перед записью движений регистра «ДенежныеСредстваКПоступлению» подготовить состав данных по движениям: включить строки и"
+    },
+    {
+      "id": "query-rule-0031",
+      "old_input_len": 210,
+      "new_input_len": 419,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1325,
+        "output_tokens": 139,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДенежныеСредстваКПоступлению»: строки из ВТ изменений плюс актуальные движен",
+      "new_input_preview": "Сформировать свод изменений перед записью движений регистра «ДенежныеСредстваКПоступлению»: учесть ранее собранные суммы"
+    },
+    {
+      "id": "query-rule-0033",
+      "old_input_len": 255,
+      "new_input_len": 515,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 622,
+        "output_tokens": 160,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДоходыИРасходыНераспределенныеИзменение» со структурой движений регистра «ДоходыИРасходыНерас",
+      "new_input_preview": "Перед расчетом изменений движений регистра «ДоходыИРасходыНераспределенные» подготовить пустой набор данных для сопостав"
+    },
+    {
+      "id": "query-rule-0032",
+      "old_input_len": 216,
+      "new_input_len": 429,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1215,
+        "output_tokens": 142,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ПромокодыКСписаниюСерверЛояльности»: строки из ВТ изменений плюс актуальные ",
+      "new_input_preview": "Подготовить данные для проверки доступности промокодов перед записью движений: учесть промокоды из параметра &Промокод, "
+    },
+    {
+      "id": "query-rule-0034",
+      "old_input_len": 199,
+      "new_input_len": 309,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 698,
+        "output_tokens": 110,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДоходыИРасходыНераспределенныеПередЗаписью» по движениям регистра «ДоходыИРас",
+      "new_input_preview": "Собрать перед записью движения регистра «ДоходыИРасходыНераспределенные» по регистратору &Регистратор с учетом условия &"
+    },
+    {
+      "id": "query-rule-0035",
+      "old_input_len": 212,
+      "new_input_len": 463,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 150,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДоходыИРасходыНераспределенные»: строки из ВТ изменений плюс актуальные движ",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «ДоходыИРасходыНераспределенные»: учесть строки подготовленных измен"
+    },
+    {
+      "id": "query-rule-0036",
+      "old_input_len": 212,
+      "new_input_len": 436,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1325,
+        "output_tokens": 143,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДоходыИРасходыНераспределенные»: строки из ВТ изменений плюс актуальные движ",
+      "new_input_preview": "Собрать перед записью движений регистра «ДоходыИРасходыНераспределенные» итоговые изменения по организации, документу и "
+    },
+    {
+      "id": "query-rule-0037",
+      "old_input_len": 237,
+      "new_input_len": 370,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 605,
+        "output_tokens": 124,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияДоходыИРасходыОтложенныеИзменение» со структурой движений регистра «ДоходыИРасходыОтложенные»",
+      "new_input_preview": "Подготовить набор полей для анализа изменений движений регистра накопления «ДоходыИРасходыОтложенные» перед записью доку"
+    },
+    {
+      "id": "query-rule-0038",
+      "old_input_len": 187,
+      "new_input_len": 314,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 681,
+        "output_tokens": 110,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияДоходыИРасходыОтложенныеПередЗаписью» по движениям регистра «ДоходыИРасходыОт",
+      "new_input_preview": "Собрать движения регистра «ДоходыИРасходыОтложенные» перед записью для регистратора &Регистратор с учетом условия &Замещ"
+    },
+    {
+      "id": "query-rule-0039",
+      "old_input_len": 206,
+      "new_input_len": 400,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 818,
+        "output_tokens": 135,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДоходыИРасходыОтложенные»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Собрать набор данных перед записью движений регистра «ДоходыИРасходыОтложенные»: включить строки из набора изменений «Дв"
+    },
+    {
+      "id": "query-rule-0040",
+      "old_input_len": 206,
+      "new_input_len": 323,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1288,
+        "output_tokens": 115,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ДоходыИРасходыОтложенные»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Подготовить набор изменений перед записью движений регистра «ДоходыИРасходыОтложенные»: сопоставить уже рассчитанные сум"
+    },
+    {
+      "id": "query-rule-0042",
+      "old_input_len": 177,
+      "new_input_len": 341,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 588,
+        "output_tokens": 118,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗаказыНаПеремещениеПередЗаписью» по движениям регистра «ЗаказыНаПеремещение» ",
+      "new_input_preview": "Собрать перед записью движения регистра «ЗаказыНаПеремещение» по регистратору &Регистратор при условии &Замещение: вывес"
+    },
+    {
+      "id": "query-rule-0041",
+      "old_input_len": 222,
+      "new_input_len": 455,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 568,
+        "output_tokens": 145,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗаказыНаПеремещениеИзменение» со структурой движений регистра «ЗаказыНаПеремещение» (без стро",
+      "new_input_preview": "Подготовить заготовку данных для расчета изменений движений регистра «ЗаказыНаПеремещение» перед записью. В наборе должн"
+    },
+    {
+      "id": "query-rule-0043",
+      "old_input_len": 201,
+      "new_input_len": 282,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 739,
+        "output_tokens": 105,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗаказыНаПеремещение»: строки из ВТ изменений плюс актуальные движения по рег",
+      "new_input_preview": "Собрать набор движений регистра «ЗаказыНаПеремещение» перед записью: учесть строки из набора изменений и текущие движени"
+    },
+    {
+      "id": "query-rule-0044",
+      "old_input_len": 201,
+      "new_input_len": 431,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1186,
+        "output_tokens": 142,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗаказыНаПеремещение»: строки из ВТ изменений плюс актуальные движения по рег",
+      "new_input_preview": "Сформировать данные об изменениях движений регистра «ЗаказыНаПеремещение» перед записью: сопоставить ранее подготовленны"
+    },
+    {
+      "id": "query-rule-0045",
+      "old_input_len": 225,
+      "new_input_len": 351,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 559,
+        "output_tokens": 119,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗаказыНаПроизводствоИзменение» со структурой движений регистра «ЗаказыНаПроизводство» (без ст",
+      "new_input_preview": "Подготовить набор полей для фиксации изменений движений регистра накопления «ЗаказыНаПроизводство» перед записью: номер "
+    },
+    {
+      "id": "query-rule-0046",
+      "old_input_len": 179,
+      "new_input_len": 315,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 579,
+        "output_tokens": 111,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗаказыНаПроизводствоПередЗаписью» по движениям регистра «ЗаказыНаПроизводство",
+      "new_input_preview": "Собрать движения регистра «ЗаказыНаПроизводство» перед записью по регистратору &Регистратор при условии &Замещение. В ре"
+    },
+    {
+      "id": "query-rule-0047",
+      "old_input_len": 202,
+      "new_input_len": 410,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 719,
+        "output_tokens": 137,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗаказыНаПроизводство»: строки из ВТ изменений плюс актуальные движения по ре",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «ЗаказыНаПроизводство»: включить строки изменений «ДвиженияЗаказыНаП"
+    },
+    {
+      "id": "query-rule-0048",
+      "old_input_len": 202,
+      "new_input_len": 440,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1132,
+        "output_tokens": 144,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗаказыНаПроизводство»: строки из ВТ изменений плюс актуальные движения по ре",
+      "new_input_preview": "Собрать данные для подготовки записи движений регистра «ЗаказыНаПроизводство»: сопоставить строки изменений перед запись"
+    },
+    {
+      "id": "query-rule-0049",
+      "old_input_len": 216,
+      "new_input_len": 518,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 545,
+        "output_tokens": 160,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗаказыПокупателейИзменение» со структурой движений регистра «ЗаказыПокупателей» (без строк да",
+      "new_input_preview": "Для обработки записи подготовить набор данных «ДвиженияЗаказыПокупателейИзменение», соответствующий движениям регистра н"
+    },
+    {
+      "id": "query-rule-0050",
+      "old_input_len": 142,
+      "new_input_len": 190,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 454,
+        "output_tokens": 77,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ТаблицаДвижений» по движениям регистра «регистра» (параметры &Регистратор, &Замещение",
+      "new_input_preview": "Подготовить набор движений регистра заказов покупателей из параметра &ТаблицаДвижений для дальнейшей обработки: сохранит"
+    },
+    {
+      "id": "query-rule-0051",
+      "old_input_len": 133,
+      "new_input_len": 219,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 438,
+        "output_tokens": 85,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/ЗаказыПокупателей/Ext/ManagerModule.bsl:64), эквивален",
+      "new_input_preview": "Для сценария модуля менеджера регистра накопления ЗаказыПокупателей подготовить данные по движениям перед записью: по ка"
+    },
+    {
+      "id": "query-rule-0052",
+      "old_input_len": 203,
+      "new_input_len": 738,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1080,
+        "output_tokens": 220,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ЗаказыПокупателей» (виртуальная таблица .Остатки), с отбором по условию из контекста модуля.",
+      "new_input_preview": "Для массива заказов &МассивЗаказов сформировать данные контроля по регистру накопления «ЗаказыПокупателей»: текущий оста"
+    },
+    {
+      "id": "query-rule-0053",
+      "old_input_len": 136,
+      "new_input_len": 142,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 429,
+        "output_tokens": 66,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/ЗаказыПокупателей/Ext/RecordSetModule.bsl:206), эквива",
+      "new_input_preview": "Получить список уникальных заказов покупателя, по которым есть движения в регистре накопления ЗаказыПокупателей для реги"
+    },
+    {
+      "id": "query-rule-0054",
+      "old_input_len": 173,
+      "new_input_len": 319,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 567,
+        "output_tokens": 112,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗаказыПокупателейПередЗаписью» по движениям регистра «ЗаказыПокупателей» (пар",
+      "new_input_preview": "Собрать движения регистра «ЗаказыПокупателей» перед записью по регистратору &Регистратор с учетом параметра &Замещение. "
+    },
+    {
+      "id": "query-rule-0055",
+      "old_input_len": 221,
+      "new_input_len": 349,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 548,
+        "output_tokens": 118,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗаказыПоставщикамИзменение» со структурой движений регистра «ЗаказыПоставщикам» (без строк да",
+      "new_input_preview": "Подготовить набор данных для последующего расчета изменений движений регистра «ЗаказыПоставщикам» перед записью: НомерСт"
+    },
+    {
+      "id": "query-rule-0056",
+      "old_input_len": 142,
+      "new_input_len": 213,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 456,
+        "output_tokens": 83,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ТаблицаДвижений» по движениям регистра «регистра» (параметры &Регистратор, &Замещение",
+      "new_input_preview": "Подготовить набор данных «ТаблицаДвижений» для дальнейшей обработки движений заказа поставщику: из переданной таблицы &Т"
+    },
+    {
+      "id": "query-rule-0057",
+      "old_input_len": 133,
+      "new_input_len": 183,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 438,
+        "output_tokens": 76,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/ЗаказыПоставщикам/Ext/ManagerModule.bsl:64), эквивален",
+      "new_input_preview": "Для сценария менеджера регистра накопления ЗаказыПоставщикам получить из подготовленных движений перед записью данные по"
+    },
+    {
+      "id": "query-rule-0059",
+      "old_input_len": 136,
+      "new_input_len": 141,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 429,
+        "output_tokens": 65,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/ЗаказыПоставщикам/Ext/RecordSetModule.bsl:192), эквива",
+      "new_input_preview": "Для регистра накопления ЗаказыПоставщикам получить список заказов поставщику, по которым есть движения, созданные регист"
+    },
+    {
+      "id": "query-rule-0058",
+      "old_input_len": 203,
+      "new_input_len": 562,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1016,
+        "output_tokens": 176,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ЗаказыПоставщикам» (виртуальная таблица .Остатки), с отбором по условию из контекста модуля.",
+      "new_input_preview": "Для заказов поставщикам из &МассивЗаказов подготовить данные для контроля планируемых поступлений: по активным положител"
+    },
+    {
+      "id": "query-rule-0060",
+      "old_input_len": 294,
+      "new_input_len": 305,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 597,
+        "output_tokens": 109,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать движения регистра «ЗаказыПоставщикам» перед записью для регистратора &Регистратор с учетом условия &Замещение: в",
+      "new_input_preview": "Собрать движения регистра «ЗаказыПоставщикам» перед записью для регистратора &Регистратор с учетом условия &Замещение: п"
+    },
+    {
+      "id": "query-rule-0061",
+      "old_input_len": 188,
+      "new_input_len": 304,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 554,
+        "output_tokens": 107,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыИзменение» со структурой движений регистра «Запасы» (без строк данных, только схема). И",
+      "new_input_preview": "Подготовить набор полей для расчета изменений движений регистра накопления «Запасы» перед записью: сохранить измерения д"
+    },
+    {
+      "id": "query-rule-0062",
+      "old_input_len": 151,
+      "new_input_len": 371,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 586,
+        "output_tokens": 125,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПередЗаписью» по движениям регистра «Запасы» (параметры &Регистратор, &",
+      "new_input_preview": "Собрать перед записью движения регистра накопления «Запасы» по текущему регистратору &Регистратор при условии &Замещение"
+    },
+    {
+      "id": "query-rule-0063",
+      "old_input_len": 188,
+      "new_input_len": 284,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 731,
+        "output_tokens": 105,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «Запасы»: строки из ВТ изменений плюс актуальные движения по регистратору (&Р",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «Запасы»: включить строки изменений запасов и действующие движения р"
+    },
+    {
+      "id": "query-rule-0065",
+      "old_input_len": 200,
+      "new_input_len": 207,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 429,
+        "output_tokens": 87,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ЗапасыВРазрезеГТД» (виртуальная таблица .Остатки), с отбором по условию из контекста модуля.",
+      "new_input_preview": "Получить один номер ГТД из текущих остатков регистра «ЗапасыВРазрезеГТД» с учетом условия отбора, заданного в контексте "
+    },
+    {
+      "id": "query-rule-0064",
+      "old_input_len": 188,
+      "new_input_len": 565,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1265,
+        "output_tokens": 176,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «Запасы»: строки из ВТ изменений плюс актуальные движения по регистратору (&Р",
+      "new_input_preview": "Для записи движений регистра «Запасы» подготовить данные изменения запасов: сопоставить ранее рассчитанные строки Движен"
+    },
+    {
+      "id": "query-rule-0066",
+      "old_input_len": 221,
+      "new_input_len": 428,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 561,
+        "output_tokens": 137,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыВРазрезеГТДИзменение» со структурой движений регистра «ЗапасыВРазрезеГТД» (без строк да",
+      "new_input_preview": "Подготовить набор данных для фиксации изменений движений регистра «ЗапасыВРазрезеГТД» перед записью. В составе нужны рек"
+    },
+    {
+      "id": "query-rule-0067",
+      "old_input_len": 173,
+      "new_input_len": 311,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 580,
+        "output_tokens": 110,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыВРазрезеГТДПередЗаписью» по движениям регистра «ЗапасыВРазрезеГТД» (пар",
+      "new_input_preview": "Собрать движения регистра «ЗапасыВРазрезеГТД» перед записью для регистратора &Регистратор с учетом условия &Замещение: п"
+    },
+    {
+      "id": "query-rule-0068",
+      "old_input_len": 199,
+      "new_input_len": 439,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 726,
+        "output_tokens": 144,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыВРазрезеГТД»: строки из ВТ изменений плюс актуальные движения по регис",
+      "new_input_preview": "Собрать данные перед записью движений регистра «ЗапасыВРазрезеГТД»: включить строки изменений и актуальные движения этог"
+    },
+    {
+      "id": "query-rule-0069",
+      "old_input_len": 199,
+      "new_input_len": 614,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1163,
+        "output_tokens": 188,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыВРазрезеГТД»: строки из ВТ изменений плюс актуальные движения по регис",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыВРазрезеГТД» подготовить свод изменений по организации, стране происхождения, ном"
+    },
+    {
+      "id": "query-rule-0070",
+      "old_input_len": 212,
+      "new_input_len": 335,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 525,
+        "output_tokens": 115,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыВРемонтеИзменение» со структурой движений регистра «ЗапасыВРемонте» (без строк данных, ",
+      "new_input_preview": "Подготовить данные для последующего расчета изменений движений регистра «ЗапасыВРемонте» перед записью: предусмотреть по"
+    },
+    {
+      "id": "query-rule-0071",
+      "old_input_len": 167,
+      "new_input_len": 268,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 544,
+        "output_tokens": 100,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыВРемонтеПередЗаписью» по движениям регистра «ЗапасыВРемонте» (параметры",
+      "new_input_preview": "Собрать движения регистра «ЗапасыВРемонте» перед записью по регистратору &Регистратор с учетом условия &Замещение: номен"
+    },
+    {
+      "id": "query-rule-0072",
+      "old_input_len": 196,
+      "new_input_len": 393,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 659,
+        "output_tokens": 133,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыВРемонте»: строки из ВТ изменений плюс актуальные движения по регистра",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «ЗапасыВРемонте»: включить строки подготовленных изменений и актуаль"
+    },
+    {
+      "id": "query-rule-0073",
+      "old_input_len": 196,
+      "new_input_len": 436,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1007,
+        "output_tokens": 143,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыВРемонте»: строки из ВТ изменений плюс актуальные движения по регистра",
+      "new_input_preview": "Подготовить данные для записи движений регистра «ЗапасыВРемонте»: сопоставить ранее собранные количества до записи с тек"
+    },
+    {
+      "id": "query-rule-0075",
+      "old_input_len": 183,
+      "new_input_len": 343,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 719,
+        "output_tokens": 118,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПринятыеПередЗаписью» по движениям регистра «ЗапасыИАгентскиеУслугиПрин",
+      "new_input_preview": "Собрать движения регистра «ЗапасыИАгентскиеУслугиПринятые» перед записью по параметрам &Регистратор и &Замещение: сохран"
+    },
+    {
+      "id": "query-rule-0074",
+      "old_input_len": 244,
+      "new_input_len": 482,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 693,
+        "output_tokens": 155,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыПринятыеИзменение» со структурой движений регистра «ЗапасыИАгентскиеУслугиПринятые» (бе",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыИАгентскиеУслугиПринятые» подготовить набор данных для расчета изменений принятых"
+    },
+    {
+      "id": "query-rule-0076",
+      "old_input_len": 212,
+      "new_input_len": 519,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 896,
+        "output_tokens": 164,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыИАгентскиеУслугиПринятые»: строки из ВТ изменений плюс актуальные движ",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыИАгентскиеУслугиПринятые» подготовить набор данных, отражающий состояние строк до"
+    },
+    {
+      "id": "query-rule-0077",
+      "old_input_len": 212,
+      "new_input_len": 624,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1479,
+        "output_tokens": 190,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыИАгентскиеУслугиПринятые»: строки из ВТ изменений плюс актуальные движ",
+      "new_input_preview": "Сформировать перед записью движений регистра «ЗапасыИАгентскиеУслугиПринятые» сводный набор изменений по регистратору &Р"
+    },
+    {
+      "id": "query-rule-0079",
+      "old_input_len": 191,
+      "new_input_len": 367,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 635,
+        "output_tokens": 124,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыКПоступлениюНаСкладыПередЗаписью» по движениям регистра «ЗапасыКПоступл",
+      "new_input_preview": "Собрать движения регистра «ЗапасыКПоступлениюНаСклады» перед записью для регистратора &Регистратор с учетом условия &Зам"
+    },
+    {
+      "id": "query-rule-0078",
+      "old_input_len": 248,
+      "new_input_len": 433,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 616,
+        "output_tokens": 138,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыКПоступлениюНаСкладыИзменение» со структурой движений регистра «ЗапасыКПоступлениюНаСкл",
+      "new_input_preview": "Подготовить состав данных для обработки изменений движений регистра «ЗапасыКПоступлениюНаСклады» перед записью. Для кажд"
+    },
+    {
+      "id": "query-rule-0080",
+      "old_input_len": 208,
+      "new_input_len": 448,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 817,
+        "output_tokens": 146,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыКПоступлениюНаСклады»: строки из ВТ изменений плюс актуальные движения",
+      "new_input_preview": "Подготовить данные перед записью движений регистра «ЗапасыКПоступлениюНаСклады»: включить строки изменений и актуальные "
+    },
+    {
+      "id": "query-rule-0081",
+      "old_input_len": 208,
+      "new_input_len": 574,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1336,
+        "output_tokens": 178,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыКПоступлениюНаСклады»: строки из ВТ изменений плюс актуальные движения",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыКПоступлениюНаСклады» подготовить свод изменений по регистратору &Регистратор: со"
+    },
+    {
+      "id": "query-rule-0083",
+      "old_input_len": 185,
+      "new_input_len": 349,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 621,
+        "output_tokens": 120,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыКРасходуСоСкладовПередЗаписью» по движениям регистра «ЗапасыКРасходуСоС",
+      "new_input_preview": "Собрать движения регистра «ЗапасыКРасходуСоСкладов» перед записью по регистратору &Регистратор с учетом условия &Замещен"
+    },
+    {
+      "id": "query-rule-0082",
+      "old_input_len": 239,
+      "new_input_len": 449,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 602,
+        "output_tokens": 143,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыКРасходуСоСкладовИзменение» со структурой движений регистра «ЗапасыКРасходуСоСкладов» (",
+      "new_input_preview": "Подготовить пустой набор данных для расчета изменений движений регистра «ЗапасыКРасходуСоСкладов» перед записью. Набор д"
+    },
+    {
+      "id": "query-rule-0084",
+      "old_input_len": 205,
+      "new_input_len": 310,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 796,
+        "output_tokens": 112,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыКРасходуСоСкладов»: строки из ВТ изменений плюс актуальные движения по",
+      "new_input_preview": "Собрать данные перед записью движений регистра «ЗапасыКРасходуСоСкладов»: включить строки изменений и текущие движения э"
+    },
+    {
+      "id": "query-rule-0085",
+      "old_input_len": 205,
+      "new_input_len": 490,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1299,
+        "output_tokens": 157,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыКРасходуСоСкладов»: строки из ВТ изменений плюс актуальные движения по",
+      "new_input_preview": "Подготовить перед записью движений регистра «ЗапасыКРасходуСоСкладов» итоговый набор изменений по регистратору &Регистра"
+    },
+    {
+      "id": "query-rule-0086",
+      "old_input_len": 215,
+      "new_input_len": 397,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 551,
+        "output_tokens": 130,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыНаСкладахИзменение» со структурой движений регистра «ЗапасыНаСкладах» (без строк данных",
+      "new_input_preview": "Подготовить для обработки перед записью набор полей движений регистра «ЗапасыНаСкладах» без фактических строк данных. В "
+    },
+    {
+      "id": "query-rule-0087",
+      "old_input_len": 169,
+      "new_input_len": 336,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 570,
+        "output_tokens": 117,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыНаСкладахПередЗаписью» по движениям регистра «ЗапасыНаСкладах» (парамет",
+      "new_input_preview": "Сформировать данные по движениям регистра «ЗапасыНаСкладах» перед записью для регистратора &Регистратор с учетом условия"
+    },
+    {
+      "id": "query-rule-0088",
+      "old_input_len": 197,
+      "new_input_len": 459,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 711,
+        "output_tokens": 149,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыНаСкладах»: строки из ВТ изменений плюс актуальные движения по регистр",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыНаСкладах» подготовить набор данных по строкам изменений и актуальным движениям э"
+    },
+    {
+      "id": "query-rule-0089",
+      "old_input_len": 197,
+      "new_input_len": 466,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1134,
+        "output_tokens": 151,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыНаСкладах»: строки из ВТ изменений плюс актуальные движения по регистр",
+      "new_input_preview": "Подготовить данные об изменениях запасов перед записью движений регистра «ЗапасыНаСкладах» для &Регистратор: сопоставить"
+    },
+    {
+      "id": "query-rule-0090",
+      "old_input_len": 306,
+      "new_input_len": 401,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 646,
+        "output_tokens": 133,
+        "estimated": true
+      },
+      "old_input_preview": "Подготовить набор полей для расчета изменений движений регистра «ЗапасыПереданные» перед записью: сохранить измерения дв",
+      "new_input_preview": "Сформировать заготовку данных для расчета изменений движений регистра «ЗапасыПереданные» перед записью: включить номер с"
+    },
+    {
+      "id": "query-rule-0091",
+      "old_input_len": 171,
+      "new_input_len": 375,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 650,
+        "output_tokens": 126,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПереданныеПередЗаписью» по движениям регистра «ЗапасыПереданные» (парам",
+      "new_input_preview": "Собрать движения регистра «ЗапасыПереданные» перед записью по регистратору &Регистратор с учетом условия &Замещение: сох"
+    },
+    {
+      "id": "query-rule-0092",
+      "old_input_len": 198,
+      "new_input_len": 531,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 170,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданные»: строки из ВТ изменений плюс актуальные движения по регист",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыПереданные» подготовить данные для контроля: учесть строки текущих изменений движ"
+    },
+    {
+      "id": "query-rule-0093",
+      "old_input_len": 198,
+      "new_input_len": 480,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1484,
+        "output_tokens": 154,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданные»: строки из ВТ изменений плюс актуальные движения по регист",
+      "new_input_preview": "Сформировать данные изменений перед записью движений регистра «ЗапасыПереданные» по регистратору &Регистратор: учесть ра"
+    },
+    {
+      "id": "query-rule-0094",
+      "old_input_len": 220,
+      "new_input_len": 232,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 441,
+        "output_tokens": 93,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ЗапасыПереданныеВРазрезеГТД» (виртуальная таблица .Остатки), с отбором по условию из контекс",
+      "new_input_preview": "Получить первый найденный номер ГТД по данным регистра накопления «ЗапасыПереданныеВРазрезеГТД» с учетом отбора, заданно"
+    },
+    {
+      "id": "query-rule-0095",
+      "old_input_len": 251,
+      "new_input_len": 456,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 604,
+        "output_tokens": 145,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыПереданныеВРазрезеГТДИзменение» со структурой движений регистра «ЗапасыПереданныеВРазре",
+      "new_input_preview": "Подготовить набор полей для расчета изменений движений регистра «ЗапасыПереданныеВРазрезеГТД» перед записью: НомерСтроки"
+    },
+    {
+      "id": "query-rule-0096",
+      "old_input_len": 193,
+      "new_input_len": 290,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 623,
+        "output_tokens": 105,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПереданныеВРазрезеГТДПередЗаписью» по движениям регистра «ЗапасыПередан",
+      "new_input_preview": "Собрать движения регистра «ЗапасыПереданныеВРазрезеГТД» перед записью по параметрам &Регистратор и &Замещение: номер стр"
+    },
+    {
+      "id": "query-rule-0097",
+      "old_input_len": 209,
+      "new_input_len": 413,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 791,
+        "output_tokens": 138,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданныеВРазрезеГТД»: строки из ВТ изменений плюс актуальные движени",
+      "new_input_preview": "Собрать данные перед записью движений регистра «ЗапасыПереданныеВРазрезеГТД»: включить строки изменений и, при замещении"
+    },
+    {
+      "id": "query-rule-0098",
+      "old_input_len": 209,
+      "new_input_len": 468,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1278,
+        "output_tokens": 151,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданныеВРазрезеГТД»: строки из ВТ изменений плюс актуальные движени",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыПереданныеВРазрезеГТД» сформировать данные об изменениях по запасам: учесть уже р"
+    },
+    {
+      "id": "query-rule-0099",
+      "old_input_len": 242,
+      "new_input_len": 420,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 561,
+        "output_tokens": 141,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыПереданныеВРемонтеИзменение» со структурой движений регистра «ЗапасыПереданныеВРемонте»",
+      "new_input_preview": "Подготовить для процедуры записи документа набор данных по движениям регистра «ЗапасыПереданныеВРемонте», чтобы далее ра"
+    },
+    {
+      "id": "query-rule-0100",
+      "old_input_len": 187,
+      "new_input_len": 311,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 579,
+        "output_tokens": 110,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПереданныеВРемонтеПередЗаписью» по движениям регистра «ЗапасыПереданные",
+      "new_input_preview": "Собрать движения регистра «ЗапасыПереданныеВРемонте» перед записью по регистратору &Регистратор с учетом условия &Замеще"
+    },
+    {
+      "id": "query-rule-0101",
+      "old_input_len": 206,
+      "new_input_len": 304,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 711,
+        "output_tokens": 110,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданныеВРемонте»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «ЗапасыПереданныеВРемонте»: учесть строки изменений и текущие движен"
+    },
+    {
+      "id": "query-rule-0103",
+      "old_input_len": 216,
+      "new_input_len": 210,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 438,
+        "output_tokens": 88,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «ЗапасыПринятыеВРазрезеГТД» (виртуальная таблица .Остатки), с отбором по условию из контекста",
+      "new_input_preview": "Получить один номер ГТД по регистру «ЗапасыПринятыеВРазрезеГТД» для доступных запасов с учетом отбора из контекста модул"
+    },
+    {
+      "id": "query-rule-0102",
+      "old_input_len": 206,
+      "new_input_len": 392,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1095,
+        "output_tokens": 132,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПереданныеВРемонте»: строки из ВТ изменений плюс актуальные движения п",
+      "new_input_preview": "Собрать перед записью движения регистра «ЗапасыПереданныеВРемонте» по номенклатуре, характеристике, серии и сервисному ц"
+    },
+    {
+      "id": "query-rule-0104",
+      "old_input_len": 245,
+      "new_input_len": 348,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 595,
+        "output_tokens": 118,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияЗапасыПринятыеВРазрезеГТДИзменение» со структурой движений регистра «ЗапасыПринятыеВРазрезеГТ",
+      "new_input_preview": "Подготовить данные для учета изменений движений регистра «ЗапасыПринятыеВРазрезеГТД» перед записью: НомерСтроки, Организ"
+    },
+    {
+      "id": "query-rule-0105",
+      "old_input_len": 189,
+      "new_input_len": 337,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 614,
+        "output_tokens": 117,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияЗапасыПринятыеВРазрезеГТДПередЗаписью» по движениям регистра «ЗапасыПринятыеВ",
+      "new_input_preview": "Собрать движения регистра «ЗапасыПринятыеВРазрезеГТД» перед записью для регистратора &Регистратор с учетом условия &Заме"
+    },
+    {
+      "id": "query-rule-0106",
+      "old_input_len": 207,
+      "new_input_len": 360,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 778,
+        "output_tokens": 124,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПринятыеВРазрезеГТД»: строки из ВТ изменений плюс актуальные движения ",
+      "new_input_preview": "Подготовить данные перед записью движений регистра «ЗапасыПринятыеВРазрезеГТД»: включить строки из набора изменений «Дви"
+    },
+    {
+      "id": "query-rule-0107",
+      "old_input_len": 207,
+      "new_input_len": 461,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1255,
+        "output_tokens": 150,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «ЗапасыПринятыеВРазрезеГТД»: строки из ВТ изменений плюс актуальные движения ",
+      "new_input_preview": "Перед записью движений регистра «ЗапасыПринятыеВРазрезеГТД» определить изменения количества по данным до записи и текущи"
+    },
+    {
+      "id": "query-rule-0108",
+      "old_input_len": 248,
+      "new_input_len": 364,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 677,
+        "output_tokens": 124,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияКнигаУчетаДоходовИРасходовИзменение» со структурой движений регистра «КнигаУчетаДоходовИРасхо",
+      "new_input_preview": "Подготовить набор данных для последующего расчета изменений движений регистра «КнигаУчетаДоходовИРасходов» перед записью"
+    },
+    {
+      "id": "query-rule-0109",
+      "old_input_len": 254,
+      "new_input_len": 377,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 605,
+        "output_tokens": 125,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияНДСАвансыПоДоговорамКомиссииИзменение» со структурой движений регистра «НДСАвансыПоДоговорамК",
+      "new_input_preview": "Подготовить данные для последующего расчета изменений движений регистра «НДСАвансыПоДоговорамКомиссии» при записи: Номер"
+    },
+    {
+      "id": "query-rule-0110",
+      "old_input_len": 195,
+      "new_input_len": 328,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 624,
+        "output_tokens": 115,
+        "estimated": true
+      },
+      "old_input_preview": "Поместить результат выборки во ВТ «ДвиженияНДСАвансыПоДоговорамКомиссииПередЗаписью» по движениям регистра «НДСАвансыПоД",
+      "new_input_preview": "Собрать движения регистра «НДСАвансыПоДоговорамКомиссии» перед записью для регистратора &Регистратор с учетом условия &З"
+    },
+    {
+      "id": "query-rule-0111",
+      "old_input_len": 210,
+      "new_input_len": 380,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 790,
+        "output_tokens": 129,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «НДСАвансыПоДоговорамКомиссии»: строки из ВТ изменений плюс актуальные движен",
+      "new_input_preview": "Сформировать данные перед записью движений регистра «НДСАвансыПоДоговорамКомиссии»: учесть строки из набора изменений и "
+    },
+    {
+      "id": "query-rule-0112",
+      "old_input_len": 210,
+      "new_input_len": 454,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1278,
+        "output_tokens": 148,
+        "estimated": true
+      },
+      "old_input_preview": "Собрать ВТ перед записью движений регистра «НДСАвансыПоДоговорамКомиссии»: строки из ВТ изменений плюс актуальные движен",
+      "new_input_preview": "Сформировать данные для записи изменений регистра «НДСАвансыПоДоговорамКомиссии» по регистратору &Регистратор: сопостави"
+    },
+    {
+      "id": "query-rule-0113",
+      "old_input_len": 221,
+      "new_input_len": 586,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 1029,
+        "output_tokens": 183,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «НДСПредъявленныйРеализация0» (виртуальная таблица .Остатки), с отбором по условию из контекс",
+      "new_input_preview": "Нужно определить счета-фактуры по регистру накопления «НДСПредъявленныйРеализация0», для которых есть остатки по организ"
+    },
+    {
+      "id": "query-rule-0114",
+      "old_input_len": 144,
+      "new_input_len": 157,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 435,
+        "output_tokens": 69,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/НДСПредъявленныйРеализация0/Ext/ManagerModule.bsl:142)",
+      "new_input_preview": "Получить из регистра сведений ХранилищеДанных сохраненные данные и их владельцев только для записей, где владельцем явля"
+    },
+    {
+      "id": "query-rule-0115",
+      "old_input_len": 222,
+      "new_input_len": 536,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 956,
+        "output_tokens": 166,
+        "estimated": true
+      },
+      "old_input_preview": "Запрос к остаткам регистра «НДСПредъявленныйРеализация0» (виртуальная таблица .Остатки), с отбором по условию из контекс",
+      "new_input_preview": "Найти в регистре накопления «НДСПредъявленныйРеализация0» активные записи по организациям, у которых включен раздельный "
+    },
+    {
+      "id": "query-rule-0116",
+      "old_input_len": 200,
+      "new_input_len": 354,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 560,
+        "output_tokens": 125,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияНДФЛДоходыИзменение» со структурой движений регистра «НДФЛДоходы» (без строк данных, только с",
+      "new_input_preview": "Перед записью движений по регистру «НДФЛДоходы» подготовить пустой набор данных для последующего расчета изменений по ст"
+    },
+    {
+      "id": "query-rule-0117",
+      "old_input_len": 278,
+      "new_input_len": 342,
+      "failure_mode_changed": true,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 600,
+        "output_tokens": 115,
+        "estimated": true
+      },
+      "old_input_preview": "Создать пустую ВТ «ДвиженияНДФЛРасчетыНалоговыхАгентовСБюджетомИзменение» со структурой движений регистра «НДФЛРасчетыНа",
+      "new_input_preview": "Подготовить данные для расчета изменений движений регистра «НДФЛРасчетыНалоговыхАгентовСБюджетом» перед записью: НомерСт"
+    },
+    {
+      "id": "query-rule-0118",
+      "old_input_len": 155,
+      "new_input_len": 354,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 524,
+        "output_tokens": 119,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/НачисленияУдержанияПоСотрудникамАвансом/Ext/ManagerMod",
+      "new_input_preview": "Найти документы-регистраторы движений регистра накопления НачисленияУдержанияПоСотрудникам, у которых в самом движении о"
+    },
+    {
+      "id": "query-rule-0120",
+      "old_input_len": 141,
+      "new_input_len": 177,
+      "failure_mode_changed": false,
+      "blacklist_hits": [],
+      "usage": {
+        "input_tokens": 439,
+        "output_tokens": 74,
+        "estimated": true
+      },
+      "old_input_preview": "Получить уникальные документы из регистра накопления ОплатаДокументов по регистратору &Регистратор, исключив строки без ",
+      "new_input_preview": "Для указанного регистратора &Регистратор определить список документов, по которым есть записи в регистре накопления Опла"
+    },
+    {
+      "id": "query-rule-0119",
+      "old_input_len": 134,
+      "new_input_len": 240,
+      "failure_mode_changed": false,
+      "blacklist_hits": [
+        "ВТ"
+      ],
+      "usage": {
+        "input_tokens": 551,
+        "output_tokens": 90,
+        "estimated": true
+      },
+      "old_input_preview": "Написать запрос 1С по сценарию модуля (conf/AccumulationRegisters/ОплатаДокументов/Ext/RecordSetModule.bsl:45), эквивале",
+      "new_input_preview": "Для массива документов &МассивДокументов получить из регистра накопления ОплатаДокументов итоговые суммы движений по каж"
+    }
+  ]
+}

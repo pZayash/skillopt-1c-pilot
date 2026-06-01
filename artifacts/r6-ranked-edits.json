@@ -1,0 +1,33 @@
+{
+  "reasoning": "Failure-driven edits were kept as the authoritative version where they overlap with success edits: raw query output format, staging external tabular parameters, empty temporary tables via `ПЕРВЫЕ 0`, `ПОМЕСТИТЬ` with `ОБЪЕДИНИТЬ ВСЕ`, empty references, and strict metadata checks. Success-driven edits were preserved where they add distinct operational patterns: register-movement checks before write, temporary-table naming conventions, limited-use guidance for `ПЕРВЫЕ 0/1`, and semantic validation after `syntaxcheck`. Overlapping success wording about empty placeholders and union column alignment was narrowed to avoid duplicating the failure edits. [optimizer-ranked: selected 3/9 edits]",
+  "edits": [
+    {
+      "op": "replace",
+      "target": "**Remember**: Verify metadata attributes exist using `search_metadata` before writing queries.",
+      "content": "**Remember**: Перед написанием запроса проверь через `search_metadata` все используемые объекты метаданных, табличные части, допустимые источники данных, поля, измерения, ресурсы и значения перечислений. Для регистра отдельно уточняй, существует ли нужная виртуальная таблица (`Остатки`, `Обороты`, `ОстаткиИОбороты`) или нужно читать основную таблицу регистра. Для каждого поля из `ВЫБРАТЬ`, `ГДЕ`, `ПО`, `СГРУППИРОВАТЬ ПО`, `ИМЕЮЩИЕ` и `ИНДЕКСИРОВАТЬ ПО` убедись, что оно реально есть в выбранном источнике.\n\n**Remember**: Не выводи имена регистров, полей и значений `ЗНАЧЕНИЕ(...)` из смысла задачи, названий временных таблиц или похожих объектов. Для уже переданных ВТ используй имя ВТ из задачи буквально и обращайся только к явно заданным колонкам или колонкам, сформированным в предыдущих пакетах запроса. После написания запроса проверь одинаковость всех псевдонимов и имен ВТ посимвольно.",
+      "support_count": 6,
+      "source_type": "failure"
+    },
+    {
+      "op": "insert_after",
+      "target": "раздел «## Когда использовать»",
+      "content": "## Формат ответа\n\nЕсли задача просит текст запроса, возвращай именно сырой текст языка запросов 1С: первый значимый оператор должен быть `ВЫБРАТЬ`. Не оборачивай запрос в строковый литерал BSL, не добавляй `Запрос = Новый Запрос`, `Запрос.Текст =`, `УстановитьПараметр`, `Выгрузить()` или другой модульный код.\n\nКогда нужен запрос для `syntaxcheck` или другой проверки, не добавляй внешние кавычки и обязательные префиксы `|` в начале строк. Markdown-блок допустим, но внутри него должен быть только текст запроса. Если нужно подготовить пустой набор данных, всё равно сформируй запрос, например через `ВЫБРАТЬ ПЕРВЫЕ 0 ...`, а не список полей или BSL-создание `ТаблицаЗначений`.",
+      "support_count": 5,
+      "source_type": "failure"
+    },
+    {
+      "op": "append",
+      "content": "### Семантическая самопроверка после syntaxcheck\n\n- В ветках `ОБЪЕДИНИТЬ ВСЕ` сохраняй одинаковый порядок, смысл и совместимые типы колонок; во второй и следующих ветках пиши выражения так, чтобы их можно было сверить с первой веткой без догадок.\n- Не соединяй подготовленные строки и текущие движения по неполному набору измерений: пропущенное измерение даст дубли или смешает разные аналитики, даже если запрос пройдет проверку синтаксиса.\n- Не оставляй выборку из регистра без фильтра по `&Регистратор`, если задача относится к движениям конкретного документа или записи.\n- Не дублируй одно и то же поле движения под разными алиасами как «изменение» или «перед записью», если нет явного расчета или понятной схемы объединения источников.\n- Перед ответом проверь, что текст запроса не содержит незавершенных операторов после `;`, заготовочных хвостов и служебного текста вне запроса.",
+      "support_count": 17,
+      "source_type": "success"
+    }
+  ],
+  "ranking_details": {
+    "reasoning": "Selected edits that prevent broad classes of recurring failures: metadata hallucinations and wrong virtual table choices, incorrect response/query wrapping for raw-query tasks and syntaxcheck, and semantic mistakes that pass syntaxcheck but produce wrong results. More specific edge cases like empty references, UNION temp-table syntax, or register movement scenarios rank lower.",
+    "selected_indices": [
+      4,
+      0,
+      8
+    ]
+  }
+}

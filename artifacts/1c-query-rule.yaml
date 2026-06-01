@@ -1,0 +1,39 @@
+_base_: ../../tools/skillopt/configs/_base_/default.yaml
+
+model:
+  backend: cursor_chat
+  optimizer_backend: cursor_chat
+  target_backend: openai_chat
+  optimizer: gpt-5.5
+  reasoning_effort: medium
+  cursor_chat_timeout_s: 120
+
+train:
+  num_epochs: 1
+  train_size: 80
+  batch_size: 80
+  accumulation: 1
+
+gradient:
+  minibatch_size: 6
+  merge_batch_size: 6
+  analyst_workers: 2
+
+optimizer:
+  learning_rate: 3
+
+evaluation:
+  sel_env_num: 17
+  test_env_num: 0
+  eval_test: false
+
+env:
+  name: onec_query_rule
+  skill_init: .cursor/skills/1c-query-rule/SKILL.md
+  split_mode: split_dir
+  split_dir: skillopt/datasets/1c-query-rule/split
+  max_turns: 1
+  max_completion_tokens: 16384
+  exec_timeout: 240
+  workers: 4
+  limit: 0
